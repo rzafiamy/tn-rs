@@ -393,6 +393,8 @@ static FR_ABBR: LazyLock<Vec<(Regex, &'static str)>> = LazyLock::new(|| {
         (r"\bM\.\s", "Monsieur "),
         (r"\bDr\b\.?", "Docteur"),
         (r"\bPr\b\.?", "Professeur"),
+        (r"\bSte\.?\s", "Sainte-"),
+        (r"\bSt\.?\s", "Saint-"),
         (r"\bc\.-à-d\.", "c'est-à-dire"),
         (r"\bp\. ?ex\.", "par exemple"),
         (r"\benv\.", "environ"),
@@ -1224,6 +1226,10 @@ mod tests {
     /// covers: REQ-TXT-005
     #[test]
     fn signs_and_tax_abbreviations() {
+        assert_eq!(
+            fr("À St. Malo puis Ste Anne."),
+            "À Saint-Malo puis Sainte-Anne."
+        );
         assert_eq!(
             fr("Prix : 1 250 000 € HT (+20 %)."),
             "Prix : un million deux cent cinquante mille euros hors taxes (plus vingt pour cent)."
