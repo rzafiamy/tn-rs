@@ -5,6 +5,12 @@ versions: [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-18
+
+### Added
+- French `St` / `St.` and `Ste` / `Ste.` before a name: "Saint-" and
+  "Sainte-" (`À St. Malo puis Ste Anne.` → "À Saint-Malo puis Sainte-Anne.").
+
 ## [0.3.0] - 2026-10-03
 
 ### Added
@@ -75,7 +81,8 @@ commits 2419768 and e3939e7 there), not released on its own.
 - French and English number, time, amount, unit and abbreviation rules;
   Markdown to sentences; safe mode; dates.
 
-[Unreleased]: https://github.com/rzafiamy/tn-rs/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/rzafiamy/tn-rs/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/rzafiamy/tn-rs/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/rzafiamy/tn-rs/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/rzafiamy/tn-rs/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/rzafiamy/tn-rs/releases/tag/v0.1.0

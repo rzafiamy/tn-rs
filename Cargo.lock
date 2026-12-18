@@ -667,14 +667,14 @@ dependencies = [
 
 [[package]]
 name = "tn"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "regex",
 ]
 
 [[package]]
 name = "tn-server"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "anyhow",
  "axum",
